@@ -28,20 +28,20 @@
 
 ***
 
-### Followers
-
-* As a logged in user, the user can add reviews to products.
-* Owners can delete their reviews.
-* Owners can edit the the reviews they have made. 
-* Users can view reviews posted by other users
-
-***
-
 # Bonus
 
 ### Search
 
 * users will be able to search for products by name.
 * users will be able to filter products by tag
+
+***
+
+### Followers
+
+* As a logged in user, the user can add reviews to products.
+* Owners can delete their reviews.
+* Owners can edit the the reviews they have made. 
+* Users can view reviews posted by other users
 
 ***
