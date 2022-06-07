@@ -37,11 +37,9 @@
 
 ***
 
-### Followers
+### Wishlist
 
-* As a logged in user, the user can add reviews to products.
-* Owners can delete their reviews.
-* Owners can edit the the reviews they have made. 
-* Users can view reviews posted by other users
+* As a logged in user, the user can add products to their personal wish list.
+* Owners can delete the instance of an item from their wish list.
 
 ***
