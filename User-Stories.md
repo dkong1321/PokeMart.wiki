@@ -1,4 +1,4 @@
-# 1. Login/Register User
+# Login/Register User
 
 - As a new user I will be sent to the splash page. To navigate to the login/sign-up page, there is button to get the request the form URL.
 
@@ -18,7 +18,7 @@ Logout
 
 Users will be able to access products prior to authenticating as a user. If they would like to enter a review or add their cart they will be asked to login.
 
-# 2. Products
+# 1. Products
 
 Read 
 - Both authenticated and unauthenticated user, I will be be able to see a list of products for sell on the site. I will be able to click on title or image of the product to redirect to the main details page.
@@ -37,7 +37,7 @@ Delete
 - As an authenticated user, I will be able to delete only my product postings.
 - Each product posted my an authenticated user will have a delete button. Pressing the delete button will open a modal confirming deleting of the product.
 
-# 3. Orders (products from cart)
+# 2. Orders (products from cart)
 
 Read 
 
@@ -56,4 +56,21 @@ Delete
 
 - As an authenticated user I will be able to cancel orders prior to delivery. This will delete the instance of the order and remove it from the list.
 
+3. Reviews
+
+Read 
+
+- As an authenticated user I will be able to view reviews on a specific order detail page
+
+Create
+
+- As an authenticated user I will be able add a review on a specific product detail page. 
+
+Update 
+
+- As an authenticated user I will be able to edit orders that have not been delivered. All orders in the orders page will have a button which can open a modal listing the current orders products and quantity's. The edit order form will have a button for the user to press allowing them to save their updated order and redirect to all orders.
+
+Delete
+
+- As an authenticated user I will be able to cancel orders prior to delivery. This will delete the instance of the order and remove it from the list.
 
