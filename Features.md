@@ -41,6 +41,7 @@
 
 ### Search
 
-* As a logged in user, the user search for products by name.
+* users will be able to search for products by name.
+* users will be able to filter products by tag
 
 ***
