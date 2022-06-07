@@ -56,7 +56,7 @@ Delete
 
 - As an authenticated user I will be able to cancel orders prior to delivery. This will delete the instance of the order and remove it from the list.
 
-3. Reviews
+# 3. Reviews
 
 Read 
 
@@ -74,3 +74,17 @@ Delete
 
 - As an authenticated user I will be able to cancel orders prior to delivery. This will delete the instance of the order and remove it from the list.
 
+# Bonus
+
+# 1. Search
+
+- Both authenticated and unauthenticated users will be see a search bar at the top of the page. When a user clicks the search bar they will be enter info which will dynamically render a list of products based on the search input. Click any of the products will redirect the user to the product detail page.
+
+# 2. Categories
+
+- Each product will have an optional category tag on them. Both authenticated and unauthenticated users will be able to see possible categories on the products page. Clicked each of those will filter the products to only ones with that specific category.
+
+# 3. Wishlist
+
+- Authenticated users will be able to go to their profile page to view products on their wish list.
+- Authenticated users will be able to able to see a wish-list button. Clicking the button will toggle the product in and out of the wish list.
